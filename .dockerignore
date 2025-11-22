@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv*
+.venv1*
+env/
+venv/
+venv1/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv*
+env/
+venv/
+venv1/
+ENV/
+
+# Editor
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local artifacts
+# models/*.joblib
